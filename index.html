@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+    <head>
+        <meta charset="UTF-8">
+        <title>Mini Strategy Game</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <h1>Mini Strategy Game</h1>
+            <div class="stats">
+                <p> Para:<span id="money">100</span></p>
+                <p> Nüfus:<span id="population">50</span></p>
+                <p> Yiyecek:<span id="food">50</span></p>
+                <p> Mutluluk:<span id="happiness">70</span></p>
+                <p> Gün:<span id="day">1</span></p>
+                <p> XP: <span id="xp"></span></p>
+                <p> Level: <span id="level"></span></p>
+            </div>
+            <div class="actions">
+                <button onclick="tax()">Vergi Arttır</button>
+                <button onclick="farm()">Çiftlik Kur</button>
+                <button onclick="rest()">Dinlen</button>
+                <button onclick="nextDay()">Yeni Gün</button>
+            </div>
+            <p id="event"></p>
+
+
+            <h2>🏗️ Şehir Geliştirme</h2>
+
+            <div class="buildings">
+                <p>🏠 Ev: <span id="house">0</span></p>
+                <p>🌾 Çiftlik: <span id="farm">0</span></p>
+                <p>🏭 Fabrika: <span id="factory">0</span></p>
+            </div>
+
+            <div class="actions">
+                <button onclick="buildHouse()">Ev Yap (50💰)</button>
+                <button onclick="buildFarm()">Çiftlik Yap (40💰)</button>
+                <button onclick="buildFactory()">Fabrika Yap (70💰)</button>
+            </div>
+        </div>
+        <script src="game.js"></script>
+    </body>
+</html>
